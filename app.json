@@ -1,0 +1,9 @@
+{
+  "name": "PROVA",
+  "slug": "PROVA",
+  "scheme": "PROVA2",
+  "plugins": [
+    "expo-router",
+    "expo-sqlite"
+  ]
+}
